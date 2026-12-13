@@ -1,5 +1,12 @@
 # Inbound Voice AI Agent — Sweetpea Space Cleaning
 
+## 🎥 Live Demo
+
+Watch the inbound AI voice agent in action, demonstrating automated customer call handling, service qualification, quote generation, calendar availability checks, and appointment booking.
+
+[![Watch Demo](https://img.shields.io/badge/▶_Watch_Demo-Tella-7C3AED?style=for-the-badge)](https://www.tella.com/video/ai-inbound-voice-agent-dci6)
+
+
 **Client project | Conversational AI · Automated quoting · Calendar booking**
 
 ## Overview
